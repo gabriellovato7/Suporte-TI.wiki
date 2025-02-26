@@ -8,6 +8,6 @@ Está wiki documenta todos os processos de negócios de um suporte técnico
 3. [Venda](Venda)
 3. [Atendimento](Atendimento)
 4. [Faturamento](Faturamento)
-5. [Avaliação](Avaliação)
-6. [Cancelamento](Cancelamento)
+5. [Cancelamento](Cancelamento)
+6. [Avaliação](Avaliação)
 
