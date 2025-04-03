@@ -64,8 +64,6 @@ Para a coleta de requisitos, a técnica principal seria a etnografia. Um time de
 - RN12: O backup completo do sistema deve ser realizado diariamente.
 - RN13: Planos de contingência devem ser ativados automaticamente em caso de indisponibilidade superior a 15 minutos.
 
-### Protótipos
-
 ### Histórias de usuário
 
 ### Ponto de Vista do Usuario:
