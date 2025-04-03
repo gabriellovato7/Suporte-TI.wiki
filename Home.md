@@ -19,7 +19,7 @@ Está wiki documenta todos os processos de negócios de um suporte técnico
 ### Modelo de processo de software
 Utilizaremos o sistema de cascata para a organização do projeto. 
 
-O modelo cascata foi escolhido pois os requisitos do software são bem definidos e entende-se que os requisitos são estáveis, com poucas possibilidades para eventuais mudanças.
+Optamos pelo modelo em cascata para a organização do projeto, pois os requisitos do software estão claramente definidos e apresentam baixa probabilidade de alterações. Esse modelo permite uma abordagem estruturada e sequencial, garantindo um desenvolvimento mais previsível e controlado.
 
 ### Impacto dos Stakeholders
 Os stakeholders do software seriam focados nos clientes e investidores. Como os stakeholders são majoritariamente clientes que utilizam do serviço, a produtividade e a qualidade do funcionamento da plataforma impacta diretamente na relação com a empresa e, consequentemente, com os investidores.
