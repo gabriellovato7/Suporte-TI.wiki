@@ -44,5 +44,15 @@ Para a coleta de requisitos, a técnica principal seria a etnografia. Um time de
 
 ### Histórias de usuário
 
+#Ponto de Vista do Usuario:
+- "Quero acessar um portal de autoatendimento com soluções comuns para que eu possa resolver pequenos problemas sem precisar abrir um chamado."
+- "Quero ter acesso a um suporte emergencial 24/7 para que problemas críticos sejam resolvidos rapidamente."
+- "Como um usuário, quero acessar um portal de autoatendimento com soluções comuns para que eu possa resolver pequenos problemas sem precisar abrir um chamado."
+
+#Ponto de Vista do Tecnico:
+- "Quero acessar remotamente os dispositivos dos clientes para resolver problemas sem precisar estar fisicamente no local."
+- "Quero documentar soluções para problemas recorrentes para que outros técnicos e usuários possam resolver questões sem abrir chamados."
+- "Quero encaminhar chamados mais complexos para o suporte nível 2 para garantir que o problema seja resolvido corretamente."
+- "Quero poder trocar mensagens com o cliente, tanto em casos remotos com o presenciais."
 
 
