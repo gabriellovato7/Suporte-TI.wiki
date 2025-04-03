@@ -1,6 +1,6 @@
 # Wiki de Suporte-Técnico
 
-Está wiki documenta todos os processos de negócios de um suporte técnico 
+Esta wiki tem como objetivo documentar de forma estruturada todos os processos de negócios de um suporte técnico de TI
 
 # TecnoHelp
 
