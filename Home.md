@@ -17,12 +17,16 @@ Está wiki documenta todos os processos de negócios de um suporte técnico
 ## Requisitos de Software e Protótipos
 
 ### Modelo de processo de software
-Utilizaremos o sistema de cascata para a organização do projeto. 
+Adotaremos o Modelo de Processo em Cascata para a organização e desenvolvimento do projeto.
 
-O modelo cascata foi escolhido pois os requisitos do software são bem definidos e entende-se que os requisitos são estáveis, com poucas possibilidades para eventuais mudanças.
+O Modelo Cascata foi escolhido porque os requisitos do software estão claramente definidos e são considerados estáveis, tendo pouca necessidade de revisões ao longo do desenvolvimento. Dessa forma, a abordagem sequencial e estruturada garante que cada fase seja concluída antes do início da próxima, o que facilita o planejamento e a documentação do projeto.
 
 ### Impacto dos Stakeholders
-Os stakeholders do software seriam focados nos clientes e investidores. Como os stakeholders são majoritariamente clientes que utilizam do serviço, a produtividade e a qualidade do funcionamento da plataforma impacta diretamente na relação com a empresa e, consequentemente, com os investidores.
+Os stakeholders do software são principalmente os clientes e investidores, pois ambos desempenham um papel fundamental na continuidade e crescimento do negócio.
+
+Os clientes, que utilizam a plataforma para solicitar suporte técnico e resolver problemas de TI, dependem diretamente da eficiência, confiabilidade e usabilidade do sistema. Um software bem estruturado garante uma experiência positiva, reduzindo o tempo de espera para atendimento, otimizando a resolução de chamados e melhorando a comunicação com os técnicos.
+
+Os investidores, por sua vez, estão interessados no desempenho financeiro e na reputação da empresa no mercado. A qualidade do software impacta diretamente na satisfação dos clientes, influenciando taxas de retenção, novos contratos e expansão dos serviços oferecidos
 
 ### Coleta de requisitos
 Para a coleta de requisitos, a técnica principal seria a etnografia. Um time de analistas observando e vivenciando um dia de trabalho em um cliente traria informações valiosas que permitiria mapear os pontos do processo que mais ocasionam falhas técnicas nos dispositivos, permitindo que o fluxo da aplicação se adeque as formas de trabalho da empresa.
@@ -44,17 +48,16 @@ Para a coleta de requisitos, a técnica principal seria a etnografia. Um time de
 
 ### Histórias de usuário
 
-### Ponto de Vista do Usuario:
+### Ponto de Vista do Usuário:
 - "Quero acessar um portal de autoatendimento com soluções comuns para que eu possa resolver pequenos problemas sem precisar abrir um chamado."
 - "Quero ter acesso a um suporte emergencial 24/7 para que problemas críticos sejam resolvidos rapidamente."
-- "Como um usuário, quero acessar um portal de autoatendimento com soluções comuns para que eu possa resolver pequenos problemas sem precisar abrir um chamado."
 
-### Ponto de Vista do Tecnico:
+### Ponto de Vista do Técnico:
 - "Quero acessar remotamente os dispositivos dos clientes para resolver problemas sem precisar estar fisicamente no local."
 - "Quero documentar soluções para problemas recorrentes para que outros técnicos e usuários possam resolver questões sem abrir chamados."
 - "Quero encaminhar chamados mais complexos para o suporte especializado para garantir que o problema seja resolvido corretamente."
 - "Quero poder trocar mensagens com o cliente, tanto em casos remotos com o presenciais."
 
 ### Ponto de Vista do Gestor:
-- "Quero a criação automatica de relatórios de chamados atendidos para analisar a eficiência da equipe de suporte."
+- "Quero a criação automática de relatórios de chamados atendidos para analisar a eficiência da equipe de suporte."
 
