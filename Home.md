@@ -52,7 +52,7 @@ Para a coleta de requisitos, a técnica principal seria a etnografia. Um time de
 ### Ponto de Vista do Tecnico:
 - "Quero acessar remotamente os dispositivos dos clientes para resolver problemas sem precisar estar fisicamente no local."
 - "Quero documentar soluções para problemas recorrentes para que outros técnicos e usuários possam resolver questões sem abrir chamados."
-- "Quero encaminhar chamados mais complexos para o suporte nível 2 para garantir que o problema seja resolvido corretamente."
+- "Quero encaminhar chamados mais complexos para o suporte especializado para garantir que o problema seja resolvido corretamente."
 - "Quero poder trocar mensagens com o cliente, tanto em casos remotos com o presenciais."
 
 ### Ponto de Vista do Gestor:
