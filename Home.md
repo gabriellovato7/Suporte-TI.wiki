@@ -16,6 +16,9 @@ Está wiki documenta todos os processos de negócios de um suporte técnico
 
 ## Requisitos de Software e Protótipos
 
+### Protótipos
+[Protótipos](Protótipos)
+
 ### Modelo de processo de software
 Utilizaremos o sistema de cascata para a organização do projeto. 
 
