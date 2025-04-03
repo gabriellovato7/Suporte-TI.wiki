@@ -55,4 +55,6 @@ Para a coleta de requisitos, a técnica principal seria a etnografia. Um time de
 - "Quero encaminhar chamados mais complexos para o suporte nível 2 para garantir que o problema seja resolvido corretamente."
 - "Quero poder trocar mensagens com o cliente, tanto em casos remotos com o presenciais."
 
+### Ponto de Vista do Gestor:
+- "Quero a criação automatica de relatórios de chamados atendidos para analisar a eficiência da equipe de suporte."
 
