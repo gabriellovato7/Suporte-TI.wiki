@@ -60,8 +60,6 @@ Para a coleta de requisitos, a técnica principal seria a etnografia. Um time de
 - RN11: Manutenções programadas devem ser comunicadas com no mínimo 72 horas de antecedência.
 - RN12: O backup completo do sistema deve ser realizado diariamente.
 - RN13: Planos de contingência devem ser ativados automaticamente em caso de indisponibilidade superior a 15 minutos.
-- RN14: Manutenções programadas devem ser comunicadas com no mínimo 72 horas de antecedência.
-
 
 ### Protótipos
 
