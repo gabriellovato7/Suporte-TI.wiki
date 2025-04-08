@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/06ee16a0-609a-4951-910f-48371ad623f7)
+![image](https://github.com/user-attachments/assets/03ad2ecb-f92f-46a3-8bf0-2f7155552854)
 
 # Passo a passo
 
