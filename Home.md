@@ -61,7 +61,7 @@ Para a coleta de requisitos, a técnica principal seria a etnografia. Um time de
 - RN09: Todo atendimento deve ser avaliado pelo cliente ao final do serviço.
 - RN10: Casos não resolvidos em 72 horas devem ser escalados para um nível superior de atendimento.
 - RN11: Manutenções programadas devem ser comunicadas com no mínimo 72 horas de antecedência.
-- RN12: O backup completo do sistema deve ser realizado diariamente.
+- RN12: Devera ser realizado backup's parciais diariamente e backup's completos mensalmente.
 - RN13: Planos de contingência devem ser ativados automaticamente em caso de indisponibilidade superior a 15 minutos.
 
 ### Histórias de usuário
