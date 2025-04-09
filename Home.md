@@ -54,8 +54,8 @@ Para a coleta de requisitos, a técnica principal seria a etnografia. Um time de
 - RN02: O usuário terá um período de bloqueio temporário após 3 tentativas falhas de login.
 - RN03: As solicitações de atendimento devem ser categorizadas em: alta, média ou baixa prioridade.
 - RN04: As solicitações de alta prioridade devem ter início de atendimento em até 2 horas.
-- RN05: As solicitações de média prioridade devem ter início de atendimento em até 24 horas.
-- RN06: As solicitações de baixa prioridade devem ter início de atendimento em até 48 horas.
+- RN05: As solicitações de média prioridade devem ter início de atendimento em até 6 horas.
+- RN06: As solicitações de baixa prioridade devem ter início de atendimento em até 12 horas.
 - RN07: O tempo máximo de espera para comunicação com um analista comercial deve ser de 10 minutos.
 - RN08: Atendimentos não finalizados devem ser retomados pelo mesmo atendente quando possível.
 - RN09: Todo atendimento deve ser avaliado pelo cliente ao final do serviço.
