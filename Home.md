@@ -46,8 +46,6 @@ Para a coleta de requisitos, a técnica principal seria a etnografia. Um time de
 - RNF02: O Sistema deve suportar no mínimo 500 usuários em atendimentos simultâneos, com tempo médio de resposta menor que 2 segundos, tanto em requisições comuns como em comunicações via chat.
 - RNF03: O sistema deve implementar criptografia de ponta a ponta para dados sensíveis, disponibilizar autenticação multi-fator para acesso administrativo e de funcionários do suporte, e estar em conformidade com LGPD para proteção de dados dos usuários.
 
-
-
 ### Regras de negócio
 
 - RN01: A senha do usuário deve conter no mínimo 8 caracteres, incluindo letras, números e caracteres especiais.
@@ -79,4 +77,60 @@ Para a coleta de requisitos, a técnica principal seria a etnografia. Um time de
 
 ### Ponto de Vista do Gestor:
 - "Quero a criação automatica de relatórios de chamados atendidos para analisar a eficiência da equipe de suporte."
+
+## Especificações de casos de uso
+### UC-01: Abrir chamado
+
+Função:
+Processo em que o cliente passa para realizar a abertura de um chamado.
+
+- Pré-condições:
+1. O cliente deve estar autenticado no sistema.
+
+- Atores:
+1. Cliente
+
+- Fluxo Principal:
+1. O cliente acessa a funcionalidade de abertura de chamado.
+2. O sistema exibe o formulário para preenchimento.
+3. O cliente preenche o formulário com as informações do problema.
+4. O cliente confirma o chamado. 
+5. O sistema registra o chamado e envia para a esteira do atendente.
+6. O sistema notifica o cliente que seu chamado foi publicado.
+
+### UC-02: Consultar chamado
+
+Função:
+Processo para o usuário visualizar o andamento dos chamados que abriu ou que está sob sua responsabilidade de atendimento.
+
+- Pré condições:
+1. O usuário deve estar autenticado no sistema.
+2. O chamado deve existir no sistema.
+
+- Atores 
+1. Cliente.
+2. Atendente.
+3. Técnico.
+
+- Fluxo principal:
+1. O usuário informa o número do atendimento que deseja consultar
+2. O sistema exibe as informações relevantes do atendimento como o status, descrição do problema, anexos e histórico de conversas.
+
+- Fluxo alternativo:
+1. O usuário escolhe um dos chamados recentes sob seu nome disponíveis na página inicial.
+2. O sistema exibe as informações relevantes do atendimento como o status, descrição do problema, anexos e histórico de conversas.
+
+### UC-03: Triar solicitação
+
+Função:
+Processo para categorizar os atendimentos e organizar as solicitações na esteira por categoria de natureza de chamado e prioridade.
+
+- Pré condições:
+1. O atendente deve estar autenticado no sistema.
+
+- Atores 
+1. Atendente
+
+- Fluxo principal:
+1. Após ter consultado o atendimento, o usuário 
 
