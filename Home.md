@@ -98,6 +98,9 @@ Processo em que o cliente passa para realizar a abertura de um chamado.
 5. O sistema registra o chamado e envia para a esteira do atendente.
 6. O sistema notifica o cliente que seu chamado foi publicado.
 
+- Pós-condições:
+1. O chamado fica disponível para consulta e triagem.
+
 ### UC-02: Consultar chamado
 
 Função:
@@ -150,6 +153,10 @@ Processo para categorizar os atendimentos e organizar as solicitações na estei
 8. Assim que resolvido, o atendente confirma a triagem
 9. O sistema atualiza o status do chamado para "Em análise".
 
+- Pós-condições:
+1. O chamado é atualizado com as informações de classificação.
+2. O chamado é direcionado para a área técnica apropriada.
+
 ### UC-04 Atender chamado
 
 - Atores:
@@ -183,6 +190,10 @@ Fluxos alternativos:
 9. O técnico coleta a assinatura do cliente.
 10. O técnico atualiza o status do chamado.
 11. O sistema registra o atendimento realizado.
+
+- Pós-condições:
+1. O chamado é atualizado com as informações do atendimento.
+2. O cliente é notificado sobre o andamento do chamado.
 
 ### UC-06 Negociar plano
 
@@ -240,6 +251,11 @@ Pós-condições:
 6. O cliente confirma o cancelamento.
 7. O sistema registra a solicitação de cancelamento e informa o prazo de reembolso.
 
+- Pós-condições:
+
+1. O serviço é marcado para cancelamento conforme política contratual.
+2. Uma notificação é enviada para as áreas responsáveis.
+
 ### UC-07: Consultar resultados do NPS
 
 - Ator:
@@ -256,8 +272,3 @@ Este caso de uso permite que lideranças consultem métricas de satisfação dos
 - Fluxo principal:
 1. O sistema periodicamente envia o relatório de forma automática para o e-mail de cadastro do líder.
 2. O líder acessa o seu e-mail e consulta os relatórios para a tomada de decisões.
-
-- Pós-condições:
-1. As métricas de NPS são apresentadas conforme os parâmetros solicitados.
-2. A liderança pode exportar os dados em diferentes formatos, se necessário.
-
