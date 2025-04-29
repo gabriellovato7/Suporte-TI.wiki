@@ -1,3 +1,7 @@
+## Casos de uso
+
+![Casos de USO](https://github.com/user-attachments/assets/1e277fc8-51d9-4070-96c7-f1ed8ec74aaf)
+
 ## Especificações dos casos de uso
 
 ### UC-01: Abrir chamado
