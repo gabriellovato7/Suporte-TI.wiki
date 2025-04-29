@@ -77,3 +77,7 @@ Para a coleta de requisitos, a técnica principal seria a etnografia. Um time de
 
 ### Ponto de Vista do Gestor:
 - "Quero a criação automatica de relatórios de chamados atendidos para analisar a eficiência da equipe de suporte."
+
+## Casos de Uso e Especificações
+
+[Casos de Uso](Casos-de-Uso)
