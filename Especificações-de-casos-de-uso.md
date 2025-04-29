@@ -175,7 +175,7 @@ Pós-condições:
 1. O serviço é marcado para cancelamento conforme política contratual.
 2. Uma notificação é enviada para as áreas responsáveis.
 
-### UC-07: Consultar resultados do NPS
+### UC-08: Consultar resultados do NPS
 
 - Ator:
 1. Lideranças
