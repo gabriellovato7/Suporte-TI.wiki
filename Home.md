@@ -81,3 +81,7 @@ Para a coleta de requisitos, a técnica principal seria a etnografia. Um time de
 ## Casos de Uso e Especificações
 
 [Casos de Uso](Casos-de-Uso)
+
+## Modelo Conceitual e Classes de Domínio
+
+[Modelo Conceitual](Modelo-Conceitual)
