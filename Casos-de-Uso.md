@@ -1,6 +1,7 @@
 ## Casos de uso
 
-![Casos de USO](https://github.com/user-attachments/assets/1e277fc8-51d9-4070-96c7-f1ed8ec74aaf)
+![Casos de USO (1)](https://github.com/user-attachments/assets/c42a5506-5edf-4ff0-a95d-3581b9b8232a)
+
 
 ## Especificações dos casos de uso
 
