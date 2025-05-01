@@ -183,6 +183,8 @@ Pós-condições:
 - Atores:
 1. Cliente
 
+- Função: Caso de uso que habilita o usuário a cancelar os seus serviços contratados pela plataforma.
+
 - Pré-condições:
 
 1. O cliente deve estar identificado no sistema.
