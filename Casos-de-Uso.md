@@ -121,6 +121,26 @@ Fluxos alternativos:
 1. O chamado é atualizado com as informações do atendimento.
 2. O cliente é notificado sobre o andamento do chamado.
 
+### UC-05 Atender chamado presencial
+
+- Atores:
+1. Técnico de campo
+
+- Função: 
+Este caso de uso permite que um técnico atenda e registre um atendimento presencial.
+
+- Pré condições:
+1. O chamado deve ser classificado como presencial.
+2. A visita deve ter sido agendada.
+
+1. O técnico aplica a solução presencialmente.
+2. O técnico coleta a assinatura do cliente e registra na aplicação.
+3. O técnico atualiza o status do chamado e documenta a ação executada.
+4. O sistema registra o atendimento realizado.
+
+- Pós-condições:
+1. O chamado é atualizado com as informações do atendimento.
+
 ### UC-06 Negociar plano
 
 - Atores:
