@@ -89,3 +89,6 @@ Para a coleta de requisitos, a técnica principal seria a etnografia. Um time de
 ## Modelo Conceitual e Classes de Domínio
 
 [Modelo Conceitual](Modelo-Conceitual)
+
+## Arquitetura
+[Arquitetura](Arquitetura)
