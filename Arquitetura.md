@@ -8,3 +8,5 @@
 
 3. **3 camadas**: Esse padrão de projeto já contempla os dois anteriores, a separação da aplicação em camadas de apresentação (front-end, interação com usuário), serviços (regras de negócio) e repositórios (acesso ao banco) contribuem para uma escalabilidade maior, e o desacoplamento permite mudanças que não necessariamente afetem toda a aplicação. 
 
+![image](https://github.com/user-attachments/assets/ce31538a-152e-4d37-8b51-563b07966545)
+
