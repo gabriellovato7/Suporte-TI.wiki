@@ -10,3 +10,11 @@
 
 ![image](https://github.com/user-attachments/assets/ce31538a-152e-4d37-8b51-563b07966545)
 
+## Requisitos não funcionais contemplados
+
+**A arquitetura orientada a serviços** permite escalar horizontalmente os serviços com maior demanda, como o chat e o atendimento, o que contribui com a RNF02 da concorrência de usuários. Esse mesmo padrão de arquitetura também contribui para RNF01, de alta disponibilidade, uma vez que, como os serviços operam de forma independente, existe um custo computacional menor para aumentar as instâncias e garantir uma maior uptime, já que é possível mapear uma estratégia e selecionar apenas módulos essenciais da aplicação.
+
+**A arquitetura das 3 camadas** facilita a substituição de serviços, que contribui para a escalabilidade, e também o reinicio de alguns módulos da aplicação em cenários críticos sem que o restante da aplicação seja comprometida, que contribui para a disponibilidade.
+
+**Arquitetura de repositórios** facilita a troca de banco de dados e manutenção da comunicação direta com a base de dados, já que as modificações seriam diretas na camada de repositórios, e não afetaria nada na camada de serviços, contribuindo para a escalabilidade e manutenção do sistema.
+
